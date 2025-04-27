@@ -1,4 +1,5 @@
 > **⚠️ Warning:** This project is currently in Alpha stage and may not be fully functional. Please use with caution in production environments!
+[中文版本](https://github.com/lhx077/FSBProcessor/wiki)
 
 # FSBProcessor Library
 
